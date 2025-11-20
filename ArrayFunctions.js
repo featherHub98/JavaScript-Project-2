@@ -12,3 +12,11 @@ function MaxMin(arr){
     return (`the max value is = ${max} and the minimum value is = ${min}`)
 }
 console.log(MaxMin([3,3,5,4,8,2]))
+function Sum(arr){
+    s = 0
+    for (  num of arr){
+        s = s + num
+    }
+    return s
+}
+console.log(Sum([3,3,5,4,8,2]))
