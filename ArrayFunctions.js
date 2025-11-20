@@ -20,3 +20,8 @@ function Sum(arr){
     return s
 }
 console.log(Sum([3,3,5,4,8,2]))
+
+function filterer(arr) {
+   return arr.filter(number => number % 2 === 0);
+}
+console.log(filterer([3,3,5,4,8,2]))
